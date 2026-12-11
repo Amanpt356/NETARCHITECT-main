@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Deep Dark Palette (Rich dark tone instead of washed-out grey) */
+  --ag-bg-base: #121212;          /* editor & canvas background */
+  --ag-bg-panel: #181818;         /* sidebars & activity strips */
+  --ag-bg-panel-dark: #1a1a1a;    /* titlebar & top header */
+  --ag-bg-surface: #1e1e1e;       /* tab inactive / input background */
+  --ag-bg-elevated: #262626;      /* dropdown / badge background */
+  --ag-bg-hover: #222222;         /* list item & tab hover */
+  --ag-bg-active: #094771;        /* list active selection */
+
+  --ag-border: #242424;           /* panel & divider borders */
+  --ag-border-subtle: #1b1b1b;
+  --ag-border-bright: #333333;
+
+  --ag-accent: #007acc;           /* focusBorder / button.background */
+  --ag-accent-light: #3794ff;     /* textLink.foreground */
+  --ag-accent-glow: rgba(0, 122, 204, 0.35);
+
+  --ag-cyan: #4fc1ff;             /* symbol / type variable */
+  --ag-cyan-glow: rgba(79, 193, 255, 0.25);
+  --ag-emerald: #4ec9b0;          /* class / type */
+  --ag-emerald-glow: rgba(78, 201, 176, 0.25);
+  --ag-amber: #dcdcaa;            /* function */
+  --ag-rose: #f14c4c;             /* error / diff deleted */
+  --ag-purple: #c586c0;           /* keyword / control flow */
+
+  --ag-text-primary: #d4d4d4;     /* editor.foreground */
+  --ag-text-secondary: #cccccc;   /* foreground */
+  --ag-text-muted: #858585;       /* descriptionForeground / line numbers */
+  --ag-text-dim: #6e7681;         /* inactive / disabled text */
+
+  --font-ui: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  --font-sans: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  --font-mono: 'Consolas', 'Courier New', 'Fira Code', monospace;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--ag-bg-base);
+  color: var(--ag-text-primary);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Custom modern scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ag-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ag-border-bright);
+}
+
+button {
+  font-family: var(--font-sans);
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+}

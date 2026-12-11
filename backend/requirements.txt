@@ -1,0 +1,15 @@
+fastapi>=0.115.6
+uvicorn[standard]>=0.34.0
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+python-dotenv>=1.0.0
+langchain>=0.3.14
+langchain-core>=0.3.30
+langchain-nvidia-ai-endpoints>=0.1.4
+langgraph>=0.2.60
+langgraph-checkpoint>=4.2.0
+langgraph-checkpoint-postgres>=3.1.2
+psycopg[binary]>=3.2.0
+psycopg-pool>=3.2.0
+openai>=1.50.0
+requests>=2.32.0
